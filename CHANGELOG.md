@@ -57,7 +57,7 @@ e o projeto adota [Versionamento Semântico](https://semver.org/lang/pt-BR/).
 - Versão do projeto: 1.0.0 → 1.1.0.
 
 ### Vinculado
-- Issue [#1](https://github.com/La-Ghosta/racionador-supri/issues/1) (Etapa 2 do Bootcamp).
+- Issue [#1](https://github.com/Ghosta-II/racionador-supri/issues/1) (Etapa 2 do Bootcamp).
 
 ## [1.0.0] - 2026-04-11
 

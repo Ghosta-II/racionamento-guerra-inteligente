@@ -1,6 +1,6 @@
 # Racionamento em Guerra Inteligente
 
-[![CI](https://github.com/La-Ghosta/racionamento-guerra-inteligente/actions/workflows/ci.yml/badge.svg)](https://github.com/La-Ghosta/racionamento-guerra-inteligente/actions/workflows/ci.yml) ![Versao](https://img.shields.io/badge/versao-2.0.0-blue) ![Python](https://img.shields.io/badge/python-3.10%2B-blue) ![Licenca](https://img.shields.io/badge/licenca-MIT-green)
+[![CI](https://github.com/Ghosta-II/racionamento-guerra-inteligente/actions/workflows/ci.yml/badge.svg)](https://github.com/Ghosta-II/racionamento-guerra-inteligente/actions/workflows/ci.yml) ![Versao](https://img.shields.io/badge/versao-2.0.0-blue) ![Python](https://img.shields.io/badge/python-3.10%2B-blue) ![Licenca](https://img.shields.io/badge/licenca-MIT-green)
 
 Ferramenta para **famílias e grupos isolados em zonas de conflito humanitário** controlarem seus suprimentos essenciais — água, comida e remédios —, preverem por quantos dias cada item ainda dura e receberem sugestões de corte no consumo. Feita para continuar útil mesmo com pouca ou nenhuma conexão.
 
@@ -64,7 +64,7 @@ Abriu o app? É só seguir as abas, da esquerda para a direita. Não precisa ins
 
 ### Briefing
 
-A equipe partiu de uma decisão inicial: em vez de começar um projeto do zero, **adotar um projeto de racionamento já existente do integrante La-Ghosta**, desenvolvido nas etapas anteriores do Bootcamp, e usá-lo como base para aperfeiçoar e ampliar, indo além do mínimo exigido pela etapa. O briefing alinhou o objetivo (uma ferramenta de racionamento útil em cenários reais de guerra).
+A equipe partiu de uma decisão inicial: em vez de começar um projeto do zero, **adotar um projeto de racionamento já existente do integrante Ghosta-II**, desenvolvido nas etapas anteriores do Bootcamp, e usá-lo como base para aperfeiçoar e ampliar, indo além do mínimo exigido pela etapa. O briefing alinhou o objetivo (uma ferramenta de racionamento útil em cenários reais de guerra).
 
 ### Ideação
 
@@ -105,7 +105,7 @@ Como parte da qualidade, também reescrevemos o carregamento de todos os grupos 
 | Luan (luluzin2025)           | feat: deletar grupo pela aba Início                   | Exclusão de grupo pela interface, refletida no banco.        |
 | Carlos (CarlosEduardoBorges) | feat: alertas de validade na aba Status               | Classificação de validade e exibição dos itens vencidos/vencendo. |
 | Murilo (YukiSukiyama)        | feat: histórico de aquisições de suprimentos          | Tabela `historico`, persistência e aba com gráfico e log.    |
-| Guilherme (La-Ghosta)        | Integração Supabase, coordenação, performance, schema | Base do projeto e infraestrutura das etapas anteriores e da Etapa 3. |
+| Guilherme (Ghosta-II)        | Integração Supabase, coordenação, performance, schema | Base do projeto e infraestrutura das etapas anteriores e da Etapa 3. |
 
 ---
 
@@ -129,7 +129,7 @@ Requer **Python 3.10+** e Git.
 
 ```bash
 # 1. Clonar o repositório
-git clone https://github.com/La-Ghosta/racionamento-guerra-inteligente.git
+git clone https://github.com/Ghosta-II/racionamento-guerra-inteligente.git
 cd racionamento-guerra-inteligente
 
 # 2. Criar e ativar um ambiente virtual

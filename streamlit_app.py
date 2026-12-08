@@ -234,10 +234,10 @@ def _renderizar_sidebar() -> None:
         st.divider()
 
         st.markdown(
-            "[📂 Repositório GitHub](https://github.com/La-Ghosta/racionamento-guerra-inteligente)"
+            "[📂 Repositório GitHub](https://github.com/Ghosta-II/racionamento-guerra-inteligente)"
         )
         st.markdown(
-            "[🐛 Issues](https://github.com/La-Ghosta/racionamento-guerra-inteligente/issues)"
+            "[🐛 Issues](https://github.com/Ghosta-II/racionamento-guerra-inteligente/issues)"
         )
 
 
